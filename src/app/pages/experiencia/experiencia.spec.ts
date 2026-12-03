@@ -1,21 +1,30 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
-import { Experiencia } from './experiencia';
+import { ExperienciaComponent } from './experiencia';
 
-describe('Experiencia', () => {
-  let component: Experiencia;
-  let fixture: ComponentFixture<Experiencia>;
+describe('ExperienciaComponent', () => {
+  let component: ExperienciaComponent;
+  let fixture: ComponentFixture<ExperienciaComponent>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [Experiencia],
+      imports: [ExperienciaComponent],
     }).compileComponents();
 
-    fixture = TestBed.createComponent(Experiencia);
+    fixture = TestBed.createComponent(ExperienciaComponent);
     component = fixture.componentInstance;
+    fixture.detectChanges();
     await fixture.whenStable();
+  });
+
+  afterEach(() => {
+    fixture.destroy();
   });
 
   it('should create', () => {
     expect(component).toBeTruthy();
+  });
+
+  it('renderiza um único h1', () => {
+    expect(fixture.nativeElement.querySelectorAll('h1').length).toBe(1);
   });
 });

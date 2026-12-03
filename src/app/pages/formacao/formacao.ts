@@ -1,4 +1,4 @@
-import { Component, inject, OnInit, signal, HostListener, PLATFORM_ID } from '@angular/core';
+import { Component, inject, OnDestroy, OnInit, signal, HostListener, PLATFORM_ID } from '@angular/core';
 import { CommonModule, isPlatformBrowser } from '@angular/common';
 import { SeoService } from '../../services/seo.service';
 
@@ -31,7 +31,7 @@ const IMAGEM_MODELO = 'exemplo.jpg';
   templateUrl: './formacao.html',
   styleUrl: './formacao.css',
 })
-export class FormacaoComponent implements OnInit {
+export class FormacaoComponent implements OnInit, OnDestroy {
   private seoService = inject(SeoService);
   private platformId = inject(PLATFORM_ID);
 
@@ -368,6 +368,15 @@ export class FormacaoComponent implements OnInit {
       descricao: 'Formação de Edevaldo das Neves Moura: Tecnólogo em Análise e Desenvolvimento de Sistemas (Unicsul) e cursos em DevOps, Linux, segurança e bancos de dados.',
       rota: '/formacao/'
     });
+  }
+
+  ngOnDestroy(): void {
+    this.modalAberto.set(false);
+    this.lightboxAberto.set(false);
+
+    if (isPlatformBrowser(this.platformId)) {
+      document.body.style.overflow = '';
+    }
   }
 
   abrirModal(item: CertificadoItem): void {

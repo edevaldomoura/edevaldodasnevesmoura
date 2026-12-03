@@ -1,4 +1,4 @@
-import { Component, inject, OnInit } from '@angular/core';
+import { Component, inject, OnDestroy, OnInit } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { Meta } from '@angular/platform-browser';
 import { SeoService } from '../../services/seo.service';
@@ -9,7 +9,7 @@ import { SeoService } from '../../services/seo.service';
   imports: [RouterLink],
   templateUrl: './nao-encontrado.html',
 })
-export class NaoEncontradoComponent implements OnInit {
+export class NaoEncontradoComponent implements OnInit, OnDestroy {
   private seoService = inject(SeoService);
   private meta = inject(Meta);
 
@@ -21,5 +21,9 @@ export class NaoEncontradoComponent implements OnInit {
       comCanonical: false
     });
     this.meta.updateTag({ name: 'robots', content: 'noindex, nofollow' });
+  }
+
+  ngOnDestroy(): void {
+    this.meta.removeTag("name='robots'");
   }
 }
