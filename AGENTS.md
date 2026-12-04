@@ -2,6 +2,11 @@
 
 Este projeto é o currículo oficial e portfólio profissional de **Edevaldo das Neves Moura** (`https://edevaldodasnevesmoura.com.br`), desenvolvido em **Angular** com **SSG (Prerendering)** e hospedado no **Cloudflare Pages**.
 
+## 0. Leitura Prévia Obrigatória
+- Antes de qualquer análise, plano ou alteração de código, leia integralmente `AGENTS.md` e `CONTEXTO.md`.
+- `AGENTS.md` contém as regras permanentes; `CONTEXTO.md` registra histórico, decisões, estado atual e pendências. Em caso de conflito, prevalece o `AGENTS.md`.
+- Não inicie os modos `PLAN` ou `BUILD` sem concluir esta leitura.
+
 ## 1. Identidade Visual (Tema Escuro / Tech)
 - **Paleta de Cores:**
   - Fundo principal: `#0b0f19`

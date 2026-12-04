@@ -47,7 +47,7 @@ export class FormacaoComponent implements OnInit, OnDestroy {
     colacao: '03 de agosto de 2020',
     emissao: '11 de setembro de 2020',
     descricao: 'Diploma oficial de Graduação Superior emitido e registrado pela Universidade Cruzeiro do Sul, reconhecido pelo Ministério da Educação (MEC), certificando a outorga de grau em Análise e Desenvolvimento de Sistemas.',
-    imagemUrl: '/img/diploma-cst-unicsul.jpg',
+    imagemUrl: '/img/diploma-curso-superior-ads.png',
     altText: 'Diploma de Graduação Superior em Análise e Desenvolvimento de Sistemas - Universidade Cruzeiro do Sul',
     tipoDoc: 'Diploma Oficial'
   };
@@ -61,7 +61,7 @@ export class FormacaoComponent implements OnInit, OnDestroy {
       titulo: 'Ciber Segurança',
       subtitulo: 'Fundamentos e Segurança em redes',
       descricao: 'Fundamentos e práticas de segurança defensiva em redes corporativas, análise de vulnerabilidades e proteção de infraestrutura.',
-      imagemUrl: 'exemplo.jpg',
+      imagemUrl: '/img/GIAC-Security-Essentials.jpg',
       altText: 'Certificado Ciber Segurança - Alura'
     },
     {
@@ -72,7 +72,7 @@ export class FormacaoComponent implements OnInit, OnDestroy {
       titulo: 'DevOps - Docker',
       subtitulo: 'DevOps: Construindo e gerindo containers com Docker',
       descricao: 'Criação de imagens, Dockerfile, redes, volumes e orquestração de containers para ambientes de desenvolvimento e produção.',
-      imagemUrl: 'exemplo.jpg',
+      imagemUrl: '/img/DevOps-Linux-Docker.jpg',
       altText: 'Certificado DevOps Docker - Alura'
     },
     {
@@ -83,7 +83,7 @@ export class FormacaoComponent implements OnInit, OnDestroy {
       titulo: 'Curso Linux',
       subtitulo: 'Comandos de Terminal, Administração, sustentação e segurança',
       descricao: 'Operação de terminal Bash, administração de serviços, monitoramento, sustentação e segurança em sistemas Linux.',
-      imagemUrl: 'exemplo.jpg',
+      imagemUrl: '/img/Certificacao-Linux-Essentials-2.jpg',
       altText: 'Certificado Linux Comandos de Terminal - Alura'
     },
     {
@@ -94,7 +94,7 @@ export class FormacaoComponent implements OnInit, OnDestroy {
       titulo: 'Curso Linux',
       subtitulo: 'Administração de usuário, permissões e dispositivos',
       descricao: 'Gerenciamento de contas de usuários, grupos, permissões especiais, montagem de sistemas de arquivos e periféricos.',
-      imagemUrl: 'exemplo.jpg',
+      imagemUrl: '/img/certificado-linux-usuarios.jpg',
       altText: 'Certificado Linux Administração de Usuários - Alura'
     },
     {
@@ -105,7 +105,7 @@ export class FormacaoComponent implements OnInit, OnDestroy {
       titulo: 'Programação PHP',
       subtitulo: 'Desenvolvimento de sistemas em PHP',
       descricao: 'Desenvolvimento de aplicações web dinâmicas em PHP com integração a formulários e servidores.',
-      imagemUrl: 'exemplo.jpg',
+      imagemUrl: '/img/Programacao-PHP.jpg',
       altText: 'Certificado Programação PHP - Curso em Vídeo'
     },
     {
@@ -116,7 +116,7 @@ export class FormacaoComponent implements OnInit, OnDestroy {
       titulo: 'Banco de Dados MYSQL',
       subtitulo: 'MYSQL - Querys, Administração, sustentação e segurança',
       descricao: 'Modelagem relacional, consultas SQL avançadas, índices, rotinas de administração, sustentação e segurança em MySQL.',
-      imagemUrl: 'exemplo.jpg',
+      imagemUrl: '/img/Banco-Dados-MYSQL.jpg',
       altText: 'Certificado Banco de Dados MySQL - Curso em Vídeo'
     },
     {
@@ -127,7 +127,7 @@ export class FormacaoComponent implements OnInit, OnDestroy {
       titulo: 'Curso de Algoritmos',
       subtitulo: 'Lógica de programação',
       descricao: 'Estruturação de pensamento lógico, variáveis, vetores, matrizes, procedimentos e funções algorítmicas.',
-      imagemUrl: 'exemplo.jpg',
+      imagemUrl: '/img/Algoritmos.jpg',
       altText: 'Certificado Algoritmos - Curso em Vídeo'
     },
     {
@@ -138,7 +138,7 @@ export class FormacaoComponent implements OnInit, OnDestroy {
       titulo: 'Curso Java',
       subtitulo: 'Desenvolvimento Java',
       descricao: 'Sintaxe e fundamentos da plataforma Java, estruturas condicionais e desenvolvimento de aplicações estruturadas.',
-      imagemUrl: 'exemplo.jpg',
+      imagemUrl: '/img/Programacao-Java.jpg',
       altText: 'Certificado Programação Java - Curso em Vídeo'
     },
     {
@@ -149,7 +149,7 @@ export class FormacaoComponent implements OnInit, OnDestroy {
       titulo: 'Java POO',
       subtitulo: 'Desenvolvimento Java Orientado a Objetos',
       descricao: 'Pilares da orientação a objetos em Java: encapsulamento, herança, polimorfismo e interfaces.',
-      imagemUrl: 'exemplo.jpg',
+      imagemUrl: '/img/Java-POO.jpg',
       altText: 'Certificado Java POO - Curso em Vídeo'
     },
     {
@@ -160,7 +160,7 @@ export class FormacaoComponent implements OnInit, OnDestroy {
       titulo: 'Curso POO PHP',
       subtitulo: 'Programação web orientada a objetos',
       descricao: 'Aplicação prática dos conceitos de POO em PHP para desenvolvimento de sistemas web modulares.',
-      imagemUrl: 'exemplo.jpg',
+      imagemUrl: '/img/Curso-POO-PHP.jpg',
       altText: 'Certificado POO PHP - Curso em Vídeo'
     },
     {
@@ -171,7 +171,7 @@ export class FormacaoComponent implements OnInit, OnDestroy {
       titulo: 'HTML5',
       subtitulo: 'Desenvolvimento de Front end de sistemas web',
       descricao: 'Construção de páginas web semânticas modernas com HTML5, multimídia e formulários.',
-      imagemUrl: 'exemplo.jpg',
+      imagemUrl: '/img/Certificado-de-Html5.jpg',
       altText: 'Certificado HTML5 - Curso em Vídeo'
     },
     {
@@ -182,7 +182,7 @@ export class FormacaoComponent implements OnInit, OnDestroy {
       titulo: 'Programação Python',
       subtitulo: 'Desenvolvimento de sistemas em Python',
       descricao: 'Lógica aplicada, manipulação de dados, automação e desenvolvimento de programas em Python.',
-      imagemUrl: 'exemplo.jpg',
+      imagemUrl: '/img/Programacao-Python.jpg',
       altText: 'Certificado Programação Python - Curso em Vídeo'
     },
     {
@@ -193,7 +193,7 @@ export class FormacaoComponent implements OnInit, OnDestroy {
       titulo: 'Google For Education',
       subtitulo: 'Ferramentas google, administração, sustentação e auditoria',
       descricao: 'Gestão administrativa, sustentação de plataformas de colaboração, controle de acessos e auditoria no Google Workspace.',
-      imagemUrl: 'exemplo.jpg',
+      imagemUrl: '/img/Certificado-Google-for-Education.jpg',
       altText: 'Certificado Google for Education - Google Labs'
     },
     {
@@ -204,7 +204,7 @@ export class FormacaoComponent implements OnInit, OnDestroy {
       titulo: 'Curso de Hardware',
       subtitulo: 'Eletrônica e Elétrica, Hardware Teórico e Prático, Redes e Linux',
       descricao: 'Eletrônica, montagem, manutenção, cabeamento estruturado de redes, redes sem fio, MS-DOS, Windows e Linux.',
-      imagemUrl: 'exemplo.jpg',
+      imagemUrl: '/img/Hardware-microcamp.jpg',
       altText: 'Certificado Hardware - MicrocampSP'
     },
     {
@@ -215,7 +215,7 @@ export class FormacaoComponent implements OnInit, OnDestroy {
       titulo: 'Web Design',
       subtitulo: 'Desenvolvimento de sistemas para internet',
       descricao: 'Criação de interfaces visuais, layout digital e desenvolvimento de soluções web para a internet.',
-      imagemUrl: 'exemplo.jpg',
+      imagemUrl: '/img/Web-Design-microcamp.jpg',
       altText: 'Certificado Web Design - MicrocampSP'
     },
     {
@@ -226,7 +226,7 @@ export class FormacaoComponent implements OnInit, OnDestroy {
       titulo: 'Tecnologias da Informação',
       subtitulo: 'Fundamentos de Computação, Lógica de Programação e Algoritmos, POO',
       descricao: 'Fundamentos da ciência da computação, lógica de programação, análise de algoritmos e orientação a objetos.',
-      imagemUrl: 'exemplo.jpg',
+      imagemUrl: '/img/Tecnologias-da-Informacao.jpg',
       altText: 'Certificado Tecnologias da Informação - MicrocampSP'
     },
     {
@@ -237,7 +237,7 @@ export class FormacaoComponent implements OnInit, OnDestroy {
       titulo: 'Sistemas de Internet',
       subtitulo: 'Programação de sistemas web',
       descricao: 'Desenvolvimento e integração de sistemas dinâmicos para a internet.',
-      imagemUrl: 'exemplo.jpg',
+      imagemUrl: '/img/Sistemas-de-Internet.jpg',
       altText: 'Certificado Sistemas de Internet - CENLEP'
     },
     {
@@ -248,7 +248,7 @@ export class FormacaoComponent implements OnInit, OnDestroy {
       titulo: 'Web Design',
       subtitulo: 'Desenvolvimento de Websites',
       descricao: 'Planejamento e construção de websites comerciais e institucionais com padrões web.',
-      imagemUrl: 'exemplo.jpg',
+      imagemUrl: '/img/Web-Design.jpg',
       altText: 'Certificado Web Design - CENLEP'
     },
     {
@@ -259,7 +259,7 @@ export class FormacaoComponent implements OnInit, OnDestroy {
       titulo: 'Montagem e Manutenção de Computadores',
       subtitulo: 'Software, Hardware, componentes, montagem e manutenção',
       descricao: 'Arquitetura de microcomputadores, diagnóstico de falhas em placas e periféricos, montagem e manutenção.',
-      imagemUrl: 'exemplo.jpg',
+      imagemUrl: '/img/Montagem-Manutencao-de-Computadores.jpg',
       altText: 'Certificado Montagem e Manutenção de Computadores - Senai SP'
     },
     {
@@ -270,7 +270,7 @@ export class FormacaoComponent implements OnInit, OnDestroy {
       titulo: 'Desenvolvimento de Games',
       subtitulo: 'Lógica de programação, linguagem C#, Unity, 3DMax, Cenários',
       descricao: 'Desenvolvimento de jogos digitais, lógica de programação em C#, engine Unity, modelagem 3DMax e animação.',
-      imagemUrl: 'exemplo.jpg',
+      imagemUrl: '/img/Desenvolvimento-de-Games.jpg',
       altText: 'Certificado Desenvolvimento de Games - MicrocampSP'
     },
     {
@@ -281,7 +281,7 @@ export class FormacaoComponent implements OnInit, OnDestroy {
       titulo: 'Curso de Liderança',
       subtitulo: 'Líderes que fazem a diferença',
       descricao: 'Liderança participativa, inteligência emocional, gestão de pessoas e trabalho em equipe.',
-      imagemUrl: 'exemplo.jpg',
+      imagemUrl: '/img/Curso-de-Lideranca.jpg',
       altText: 'Certificado Curso de Liderança - MicrocampSP'
     },
     {
@@ -292,7 +292,7 @@ export class FormacaoComponent implements OnInit, OnDestroy {
       titulo: 'Microsoft Office - Power Point',
       subtitulo: 'Desenvolvimento de slides e apresentações',
       descricao: 'Design e estruturação de apresentações corporativas e acadêmicas multimídia.',
-      imagemUrl: 'exemplo.jpg',
+      imagemUrl: '/img/Microsoft-Office-Power-Point.jpg',
       altText: 'Certificado Microsoft PowerPoint - Núcleo Cultural Santo Expedito'
     },
     {
@@ -303,7 +303,7 @@ export class FormacaoComponent implements OnInit, OnDestroy {
       titulo: 'Microsoft Office - Excel',
       subtitulo: 'Desenvolvimento de planilhas e dados',
       descricao: 'Elaboração de planilhas de cálculo, automação com fórmulas e análise de dados tabulares.',
-      imagemUrl: 'exemplo.jpg',
+      imagemUrl: '/img/Microsoft-Office-Excel.jpg',
       altText: 'Certificado Microsoft Excel - Núcleo Cultural Santo Expedito'
     },
     {
@@ -314,7 +314,7 @@ export class FormacaoComponent implements OnInit, OnDestroy {
       titulo: 'Microsoft Office - Word',
       subtitulo: 'Desenvolvimento de documentos oficiais',
       descricao: 'Editoração eletrônica, formatação normativa de documentos corporativos e ofícios.',
-      imagemUrl: 'exemplo.jpg',
+      imagemUrl: '/img/Microsoft-Office-Word.jpg',
       altText: 'Certificado Microsoft Word - Núcleo Cultural Santo Expedito'
     },
     {
@@ -325,7 +325,7 @@ export class FormacaoComponent implements OnInit, OnDestroy {
       titulo: 'Informática e Sistemas Operacionais',
       subtitulo: 'Windows 98',
       descricao: 'Fundamentos de informática, operação de computadores pessoais e ambiente Windows.',
-      imagemUrl: 'exemplo.jpg',
+      imagemUrl: '/img/Informatica-Sistemas-Operacionais.jpg',
       altText: 'Certificado Informática e Sistemas Operacionais - Núcleo Cultural Santo Expedito'
     },
     {
@@ -336,7 +336,7 @@ export class FormacaoComponent implements OnInit, OnDestroy {
       titulo: 'Auxiliar de Escritório',
       subtitulo: 'Digitação, Normas documentais',
       descricao: 'Procedimentos administrativos, elaboração e organização de documentação comercial.',
-      imagemUrl: 'exemplo.jpg',
+      imagemUrl: '/img/Auxiliar-de-escritorio.jpg',
       altText: 'Certificado Auxiliar de Escritório - Núcleo Cultural Santo Expedito'
     },
     {
@@ -347,7 +347,7 @@ export class FormacaoComponent implements OnInit, OnDestroy {
       titulo: 'Datilografia',
       subtitulo: 'Conceitos de digitação e Manutenção de Datilógrafos',
       descricao: 'Técnica de digitação por toque com precisão, agilidade e manutenção mecânica.',
-      imagemUrl: 'exemplo.jpg',
+      imagemUrl: '/img/Datilografia.jpg',
       altText: 'Certificado Datilografia - Núcleo Cultural Santo Expedito'
     }
   ];
