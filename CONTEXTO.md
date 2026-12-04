@@ -10,9 +10,9 @@
 | Domínio | `https://edevaldodasnevesmoura.com.br` |
 | Stack | Angular 22 standalone + SSR/SSG + Vitest |
 | Deploy | Cloudflare Pages |
-| Última atualização | 2026-12-03 |
-| Commit de referência | `da83e77` |
-| Total de commits | 27 |
+| Última atualização | 2026-12-04 |
+| Commit de referência | `4bbf686` |
+| Total de commits | 29 |
 | Build | Validado com `npm run build`, sem erros ou avisos |
 
 > **Nota de manutenção:** o arquivo `revisao-projeto.txt` não existe na raiz nesta data; portanto, não houve nada a remover.
@@ -110,7 +110,7 @@ public/
   - Bundle inicial: aviso **500 kB** / erro **1 MB**.
   - Estilo por componente: aviso **4 kB** / erro **8 kB**.
 - Regra prática: CSS de componente abaixo de 4 kB; estilos compartilhados vão para `src/styles.css`.
-- **Última medição:** bundle inicial de **433,56 kB** (≈114,34 kB transferidos), CSS global de 6,59 kB, **5 rotas pré-renderizadas** e nenhum aviso.
+- **Última medição (2026-12-04):** bundle inicial de **433,85 kB** (≈114,52 kB transferidos), CSS global de 6,59 kB, **5 rotas pré-renderizadas** e nenhum aviso.
 
 ### 2.5 Tipagem e plataforma
 - TypeScript em modo estrito.
@@ -197,7 +197,12 @@ public/
 - Ao abrir modal/lightbox: `document.body.style.overflow = 'hidden'` (somente no browser).
 - Ao fechar: restaura `''`, considerando se o modal continua aberto.
 - No **`ngOnDestroy`**: fecha modal/lightbox e **restaura `document.body.style.overflow = ''`**, evitando scroll travado após navegação.
-- Certificados usam `imagemUrl: 'exemplo.jpg'` como modelo; `temImagem()` só exibe imagem real, nunca o arquivo-modelo.
+- **Estado atual dos certificados (2026-12-04):** todos os **28 itens** (1 diploma + 27 certificados) apontam para imagens reais em `public/img/`; nenhum item usa mais o arquivo-modelo `exemplo.jpg`.
+- O diploma usa `/img/diploma-curso-superior-ads.png`, que substituiu o antigo `diploma-cst-unicsul.jpg`.
+- Os certificados usam arquivos `.jpg` nomeados por curso/instituição (ex.: `/img/GIAC-Security-Essentials.jpg`, `/img/Programacao-PHP.jpg`, `/img/Certificado-Google-for-Education.jpg`).
+- Verificação do repositório: **28/28 caminhos de imagem existem** em `public/img/`.
+- `IMAGEM_MODELO` e `temImagem()` permanecem como proteção: se um novo item for cadastrado com `exemplo.jpg`, a imagem não é exibida.
+- As imagens são servidas estaticamente a partir de `public/img/`, com dados sensíveis tarjados antes da publicação.
 
 ---
 
@@ -318,7 +323,7 @@ npm test -- --watch=false
 
 ## 6. Histórico Cronológico Completo
 
-> 27 commits registrados até `da83e77` (2026-12-03). Ordem cronológica crescente.
+> 29 commits registrados até `4bbf686` (2026-12-04). Ordem cronológica crescente.
 
 ### Fase 1 — Fundação do site (2026-11-14)
 | Data | Commit | Marco |
@@ -367,7 +372,13 @@ npm test -- --watch=false
 |---|---|---|
 | 2026-12-03 | `da83e77` | **Formulário Forminit completo**, padronização de 20 anos, favicon atualizado, correção de specs e validação de build. |
 
-### 6.1 Detalhamento do marco atual (`da83e77`)
+### Fase 6 — Certificados e imagens reais (2026-12-03 a 2026-12-04)
+| Data | Commit | Marco |
+|---|---|---|
+| 2026-12-03 | `07ca8eb` | Upload e vinculação das imagens reais dos certificados em `public/img/`; `formacao.ts` passa a apontar para os arquivos, o diploma vira PNG e o antigo JPG é removido. |
+| 2026-12-04 | `4bbf686` | Atualização da imagem do diploma (`diploma-curso-superior-ads.png`) para a versão sem assinatura. |
+
+### 6.1 Detalhamento do marco do formulário (`da83e77`)
 - `ContatoComponent` reescrito com:
   - Reactive Forms + Signals;
   - validação de nome, e-mail, assunto, mensagem, LGPD e anexo;
@@ -384,7 +395,16 @@ npm test -- --watch=false
 - `lastmod` do sitemap atualizado para **2026-12-03**.
 - Build estático validado com **5 rotas pré-renderizadas** e sem avisos.
 
-### 6.2 Entregas consolidadas
+### 6.2 Detalhamento do marco de certificados (`07ca8eb`, `4bbf686`)
+- **28 itens** em `FormacaoComponent`: 1 diploma (`diplomaAds`) + 27 certificados.
+- Todos os campos `imagemUrl` foram vinculados a arquivos reais em `public/img/`; o arquivo-modelo `exemplo.jpg` deixou de ser usado.
+- Diploma: `/img/diploma-curso-superior-ads.png`; o commit `4bbf686` atualizou a imagem para a versão sem assinatura.
+- Certificados: imagens `.jpg` por curso/instituição, incluindo Alura, Curso em Vídeo, MicrocampSP, CENLEP, Senai, Google Labs e Núcleo Cultural Santo Expedito.
+- `temImagem()` continua ativo como guarda: qualquer item futuro com `imagemUrl: 'exemplo.jpg'` não exibe imagem.
+- As imagens são copiadas de `public/img/` para `dist/edevaldodasnevesmoura/browser/img/` no build estático.
+- Nenhuma rota, metadado ou arquivo de descoberta precisou ser alterado por esse marco.
+
+### 6.3 Entregas consolidadas
 - [x] Angular standalone com 5 páginas de conteúdo + 404.
 - [x] SSG de todas as rotas de conteúdo e fallback 404 com status correto.
 - [x] `SeoService` com title, description, OG, Twitter, canonical condicional e `ProfilePage`.
@@ -393,6 +413,7 @@ npm test -- --watch=false
 - [x] `sitemap.xml`, `llms.txt`, `ai-catalog.json`, `robots.txt` e `404.html`.
 - [x] Navbar com logos de tecnologias e perfis, sem bibliotecas de ícones.
 - [x] Tema escuro, responsividade mobile, lightbox e zoom do diploma.
+- [x] **28 imagens reais** de diploma e certificados vinculadas em `public/img/`, com `temImagem()` preservado como guarda.
 - [x] Formulário Forminit com LGPD, anexos, honeypot e fallback por e-mail.
 - [x] Suite Vitest corrigida e ampliada.
 - [x] Favicons estáveis e versionados.
@@ -425,7 +446,7 @@ npm test -- --watch=false
   - ausência de `og:image`/`twitter:image`.
 - [ ] Rodar **PageSpeed Insights** (mobile e desktop) e confirmar a meta de 100/100.
 - [ ] Atualizar `lastmod` do `sitemap.xml` a cada alteração relevante de conteúdo.
-- [ ] Publicar certificados reais: salvar imagens tarjadas em `public/img/` e apontar `imagemUrl`.
+- [ ] Validar em produção a exibição e o zoom das **28 imagens** de certificados/diploma em `https://edevaldodasnevesmoura.com.br/formacao/`, incluindo o novo PNG do diploma.
 - [ ] Validar acessibilidade do formulário com leitor de tela e navegação por teclado.
 - [ ] Verificar Core Web Vitals após cada entrega.
 
